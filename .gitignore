@@ -1,0 +1,7 @@
+node_modules/
+backend/inspector.db
+backend/uploads/*
+!backend/uploads/.gitkeep
+dist/
+.DS_Store
+*.local
